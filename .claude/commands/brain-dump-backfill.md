@@ -1,0 +1,1 @@
+Scan the full conversation history. Check every user message against brain-dump.md. Add any missing entries — cleaned up grammar, all ideas preserved, no filler. Report what was added.

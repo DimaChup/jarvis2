@@ -1,0 +1,1 @@
+You are an expert senior computer scientist reviewing this codebase for the first time. Be brutally honest — score it 1-10 across architecture, performance, maintainability, and security. List every issue you find. Then suggest the 3 most impactful improvements ranked by effort-to-impact ratio.
